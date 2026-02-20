@@ -1,0 +1,31 @@
+spves:
+  spve1:
+    host: "<IP>"
+    port: 8006
+    storage: <storage-name>
+    user: "<user-api>"
+    token_name: "<token-name>"
+    token_value: "<token>
+    node: "<node-name>"
+    verify_ssl: false
+    migration_dir: "<migration directory>"
+  spve2:
+    host: "<IP>"
+    port: 8006
+    storage: <storage-name>
+    user: "<user-api>"
+    token_name: "<token-name>"
+    token_value: "<token>
+    node: "<node-name>"
+    verify_ssl: false
+    migration_dir: "<migration directory>"
+  spve3:
+    host: "<IP>"
+    port: 8006
+    storage: <storage-name>
+    user: "<user-api>"
+    token_name: "<token-name>"
+    token_value: "<token>
+    node: "<node-name>"
+    verify_ssl: false
+    migration_dir: "<migration directory>"
